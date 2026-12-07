@@ -1,1 +1,1 @@
-# babyshop-uz.github.io
+# babyshop-uz
